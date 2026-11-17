@@ -1,0 +1,16 @@
+{
+  "name": "mcp-redmine",
+  "version": "1.0.0",
+  "description": "MCP server for Redmine issue tracking integration",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "dotenv": "^16.4.7",
+    "node-fetch": "^3.3.2"
+  }
+}

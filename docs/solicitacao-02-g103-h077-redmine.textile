@@ -1,0 +1,37 @@
+h3. Solicitação 02 - Exceção 2 na regra de atraso na emissão (G103 / H077) - CT-e e CT-e OS
+
+*Escopo:* somente a exceção 2 nova. A regra de 168 horas (G103/H077, cStat 228) já está aplicada.
+*Fonte:* NT CT-e 2026.004 v1.01 (Valor Líquido), _seção 5 "Alteração nas Formas de Emissão do CTe, CTeOS e CTe Simplificado", pág. 10_.
+*Documentos:* *CT-e (G103)* e *CT-e OS (H077)*.
+*Vigência:* o cronograma geral da NT é homologação em _01/02/2027_ e produção em _01/03/2027_. A seção não traz data própria para esta exceção. Situação em 16/11/2026: *futura*.
+*Prioridade sugerida:* *MEDIA*.
+
+h4. O que muda
+
+Nova *Exceção 2* (texto preto na pág. 10): a rejeição 228 "Data de Emissão muito atrasada" não se aplica quando o CT-e informar o grupo *gMultaJuros* (Juros e Multa) ou o grupo *gPagAntecipado* (Antecipação de Pagamento).
+
+h4. Requisitos
+
+# Antes de aplicar a rejeição 228, verificar se o CT-e possui *gMultaJuros* ou *gPagAntecipado* em *ide*.
+# Se algum dos dois grupos estiver informado, não rejeitar por atraso de emissão, mesmo com mais de 168 horas.
+# Aplicar a mesma verificação em H077 (CT-e OS).
+
+h4. Critérios de aceite
+
+* CT-e sem *gMultaJuros* e sem *gPagAntecipado*, com atraso maior que 168 horas: continua rejeitando com cStat 228 (comportamento atual).
+* CT-e com *gMultaJuros*, com atraso maior que 168 horas: não rejeita por 228.
+* CT-e com *gPagAntecipado*, com atraso maior que 168 horas: não rejeita por 228.
+* CT-e OS (H077): mesmo comportamento do CT-e (G103).
+
+h4. Pontos a confirmar
+
+* Confirmar com a equipe se a regra 228 já verifica *gPagAntecipado* hoje. Se não verifica, o pedido é o mesmo, mas o trabalho cobre os dois grupos.
+* Confirmar a posição e os nomes das tags *gMultaJuros* e *gPagAntecipado* em *ide* no XSD da versão implantada.
+
+h4. Fora deste escopo
+
+As outras diferenças da seção 5 da v1.01 em relação à v1.00 não entram aqui: exceção de contingência com EPEC no cStat 150, remoção da exceção "somente para SEFAZ MG" e regras de EPEC removidas. Se alguma delas ainda não estiver aplicada, abrir solicitação própria.
+
+h4. Fontes
+
+* CT-e - NT 2026.004 v1.01 - pág. 10 (Exceção 2 de G103/H077, texto preto, vigente) - marcação: SEM_MARCA

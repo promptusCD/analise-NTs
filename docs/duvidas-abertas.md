@@ -116,3 +116,15 @@
 - Prioridade: MEDIA
 - Impacto: essas NTs ficam sem vigência no `calendario/calendario.yaml`; consultas de "quando vale" não têm resposta.
 - Status: pendente (conferir o cronograma no PDF e registrar a data ou confirmar que não existe)
+
+### [#009] CT-e NT 2026.004: regra de IBS/CBS no vTPrest/vPrest a partir de 2027 riscada em vermelho na v1.01 (v1.00 extraída como AMARELO)
+- Data: 2026-11-16
+- Documento: CT-e
+- NT/MOC: NT CT-e 2026.004 v1.01 (PDF em fontes/, sem JSON em catalogo/nt/cte/) e v1.00 (JSON em catalogo/nt/cte/)
+- Página: 4 (v1.01, trecho vTPrest/vPrest e vTPrestLiq); 9 (v1.01, "REPETINDO o valor de vTPrest"); 5 (v1.00)
+- Trecho: "Observação: A partir 2027, os valores de IBS e CBS compõem o Valor Total da Prestação"
+- O que parece errado: na v1.01 o trecho está em vermelho (#ee0000) com linha vermelha riscando (linhas em y≈609/618 e 728/737 da pág. 4), ou seja EXCLUÍDO pela regra 6 do AGENTS.md. O JSON v1.00 marca o mesmo trecho como AMARELO (realce amarelo no PDF v1.00). Não há JSON da v1.01 em catalogo/nt/cte/, e a legenda de cores não foi localizada no texto da v1.01 (cruzamento com "Descrição das alterações" pendente).
+- Fontes em conflito: v1.00 (IBS/CBS compõem vTPrest a partir de 2027) x v1.01 (vPrest sem IBS/CBS; vTotDFe = vTPrest + IBS + CBS a partir de 2027). Prevalece a versão oficial mais nova (v1.01). Sites não oficiais (reformatributaria.com, inventti.com.br) indicam o mesmo sentido da v1.01. Datas: o PDF v1.01 traz homologação 01/02/2027 e produção 01/03/2027; uma fonte não oficial cita produção 14/12/2026 para a v1.01. Conferir na NT oficial.
+- Prioridade: ALTA
+- Impacto: implementar o texto da v1.00 faria o vTPrest/vPrest de 2027 incluir IBS/CBS, o que contraria a v1.01 e distorce o vTotDFe.
+- Status: pendente (confirmar com o usuário e extrair o JSON da v1.01)
