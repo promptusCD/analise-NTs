@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "redmine": {
+      "command": "node",
+      "args": ["mcp-redmine/index.js"]
+    },
+    "oracle": {
+      "command": "node",
+      "args": ["mcp-oracle/index.js"]
+    }
+  }
+}

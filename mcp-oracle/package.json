@@ -1,0 +1,11 @@
+{
+  "name": "mcp-oracle",
+  "version": "1.0.0",
+  "description": "MCP server somente leitura para consultas no Oracle",
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "dotenv": "^16.4.7"
+  }
+}
